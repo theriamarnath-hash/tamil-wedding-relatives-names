@@ -1,0 +1,26 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Tamil Wedding Relatives Names",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Wedding Relatives",
+  "start_url": "/",
+  "theme_color": "#145c4b",
+  "icons": [
+    {
+      "src": "https://theriamarnath-hash.github.io/tamil-wedding-relatives-names/icon-192.png",
+      "isSquare": false,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "id": "tamil-wedding-relatives-names",
+  "description": "தமிழ் திருமண உறவினர் பெயர்களை எளிதாக அறிந்து கொள்ள உதவும் செயலி."
+}
