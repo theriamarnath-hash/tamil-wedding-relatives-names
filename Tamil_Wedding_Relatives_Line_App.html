@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#145c4b"><title>திருமண உறவினர் பட்டியல்</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7f5;color:#19372f;font-family:system-ui,"Noto Sans Tamil",sans-serif}
+header{background:linear-gradient(140deg,#124e40,#268267);color:#fff;padding:24px 18px 25px;border-radius:0 0 25px 25px}
+header .tag{font-size:11px;letter-spacing:1.2px;opacity:.8}h1{font-size:22px;margin:5px 0}header p{font-size:13px;margin:0;opacity:.9}
+main{max-width:700px;margin:auto;padding:14px}.card{background:#fff;border:1px solid #e0eae4;border-radius:18px;padding:16px;margin-bottom:13px;box-shadow:0 5px 18px #173c2d0b}
+h2{font-size:17px;margin:0 0 13px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+label{display:block;font-size:12px;font-weight:700;margin:0 0 6px;color:#49655a}
+input,select{width:100%;padding:13px;border:1px solid #d5e2da;border-radius:12px;background:#fff;font:inherit;font-size:16px;color:#19372f;outline:none}
+input:focus,select:focus{border-color:#218267;box-shadow:0 0 0 3px #21826718}.field{margin-bottom:12px}
+button{border:0;border-radius:12px;padding:12px 15px;font:inherit;font-weight:700}
+.primary{background:#176b55;color:#fff}.soft{background:#e9f4ee;color:#176b55}.red{background:#fff0ee;color:#a44339}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.preview{background:#f0f7f3;border:1px dashed #a8cbbb;border-radius:12px;padding:12px;margin-top:12px}
+.preview small{color:#6b8277}.preview strong{display:block;margin-top:4px;font-size:17px;line-height:1.6}
+.rowitem{padding:12px 0;border-bottom:1px solid #e6eee9;display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.rowitem:last-child{border:0}.line{font-size:16px;font-weight:700;line-height:1.65;overflow-wrap:anywhere}.sub{font-size:11px;color:#75877f;margin-bottom:3px}
+.rowitem button{padding:8px 10px;font-size:12px;white-space:nowrap}.empty{text-align:center;color:#819189;padding:23px 5px;font-size:13px}
+.counter{font-size:12px;color:#71847b}footer{text-align:center;color:#87968f;font-size:11px;padding:6px 0 24px}
+@media(max-width:430px){.grid{grid-template-columns:1fr}main{padding:11px}header{padding:21px 16px}}
+@media print{header{background:#fff;color:#000;border-radius:0;padding:8px}.entrycard{box-shadow:none}.no-print{display:none!important}body{background:white}.card{border:0}}
+</style></head>
+<body>
+<header><div class="tag">WEDDING FAMILY DIRECTORY</div><h1>திருமண உறவினர் பட்டியல்</h1><p>உறவு · பெயர் · துணைவர் பெயர் · ஊர் — அனைத்தும் ஒரே வரியில்</p></header>
+<main>
+<section class="card no-print">
+<h2>＋ புதிய உறவினர் சேர்க்கவும்</h2>
+<div class="grid">
+ <div class="field"><label>யார் பக்கம்?</label><select id="side"><option>மணமகன் பக்கம்</option><option>மணமகள் பக்கம்</option></select></div>
+ <div class="field"><label>குடும்பப் பிரிவு</label><select id="branch"><option>தந்தை வழி</option><option>தாய் வழி</option><option>பொது / நண்பர்கள்</option></select></div>
+</div>
+<div class="field"><label>உறவு முறை</label><select id="relation">
+<option>தாய் மாமன்</option><option>தாய் மாமி</option><option>மாமா</option><option>மாமி</option><option>சித்தப்பா</option><option>சித்தி</option><option>பெரியப்பா</option><option>பெரியம்மா</option><option>அத்தை</option><option>அத்தான்</option><option>தந்தை</option><option>தாய்</option><option>அண்ணன்</option><option>அண்ணி</option><option>தம்பி</option><option>தங்கை</option><option>அக்கா</option><option>தாத்தா</option><option>பாட்டி</option><option>மாமனார்</option><option>மாமியார்</option><option>மைத்துனர்</option><option>மைத்துனி</option><option>நண்பர்</option><option>குடும்பத்தினர்</option><option>பிற உறவினர்</option>
+</select></div>
+<div class="grid">
+ <div class="field"><label>முதல் நபர் பெயர்</label><input id="person" placeholder="உதா: கந்தன்"></div>
+ <div class="field"><label>மனைவி / கணவர் பெயர்</label><input id="spouse" placeholder="உதா: கஸ்தூரி"></div>
+</div>
+<div class="field"><label>ஊர்</label><input id="place" placeholder="உதா: புதுவை"></div>
+<div class="preview"><small>பட்டியலில் இப்படித் தெரியும்</small><strong id="sample">தாய் மாமன் – கந்தன், கஸ்தூரி, புதுவை</strong></div>
+<div class="actions"><button class="primary" id="add">பட்டியலில் சேர்</button><button class="soft" id="clear">உள்ளீடுகளை அழி</button></div>
+</section>
+<section class="card entrycard">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px"><h2 style="margin:0">சேர்த்த உறவினர் பட்டியல்</h2><span class="counter" id="count">0 வரிகள்</span></div>
+<div id="list"><div class="empty">இன்னும் யாரும் சேர்க்கப்படவில்லை.<br>மேலே விவரங்களை உள்ளிட்டு “பட்டியலில் சேர்” அழுத்துங்கள்.</div></div>
+<div class="actions no-print"><button class="soft" id="copy">அனைத்து வரிகளையும் நகலெடு</button><button class="soft" id="txt">TXT சேமி</button><button class="soft" id="pdf">PDF / Print</button><button class="red" id="clearAll">பட்டியலை நீக்கு</button></div>
+</section>
+<footer>தகவல்கள் இந்தச் சாதனத்தில் சேமிக்கப்படும் · ஆஃப்லைனிலும் பயன்படுத்தலாம்</footer>
+</main>
+<script>
+const $=x=>document.getElementById(x);let data=[];try{data=JSON.parse(localStorage.getItem('wedding_relatives_v2')||'[]')}catch(e){}
+function line(v){let a=[v.relation,v.person,v.spouse,v.place].filter(x=>x&&x.trim());return a.join(' – ').replace(v.spouse?`${v.person} – ${v.spouse}`:'',v.spouse?`${v.person}, ${v.spouse}`:'')}
+function preview(){let v={relation:$('relation').value,person:$('person').value.trim()||'கந்தன்',spouse:$('spouse').value.trim()||'கஸ்தூரி',place:$('place').value.trim()||'புதுவை'};$('sample').textContent=line(v)}
+['relation','person','spouse','place'].forEach(id=>$(id).addEventListener('input',preview));$('relation').addEventListener('change',preview);
+function persist(){localStorage.setItem('wedding_relatives_v2',JSON.stringify(data));render()}
+function render(){$('count').textContent=data.length+' வரிகள்';$('list').innerHTML='';if(!data.length){$('list').innerHTML='<div class="empty">இன்னும் யாரும் சேர்க்கப்படவில்லை.<br>மேலே விவரங்களை உள்ளிடுங்கள்.</div>';return}
+data.forEach((v,i)=>{let wrap=document.createElement('div');wrap.className='rowitem';let left=document.createElement('div');left.style.flex='1';let meta=document.createElement('div');meta.className='sub';meta.textContent=`${i+1}. ${v.side} · ${v.branch}`;let txt=document.createElement('div');txt.className='line';txt.textContent=line(v);left.append(meta,txt);let controls=document.createElement('div');controls.className='no-print';let edit=document.createElement('button');edit.className='soft';edit.textContent='திருத்து';edit.onclick=()=>{ $('side').value=v.side;$('branch').value=v.branch;$('relation').value=v.relation;$('person').value=v.person;$('spouse').value=v.spouse;$('place').value=v.place;data.splice(i,1);persist();preview();window.scrollTo({top:0,behavior:'smooth'})};let del=document.createElement('button');del.className='red';del.textContent='நீக்கு';del.style.marginLeft='5px';del.onclick=()=>{data.splice(i,1);persist()};controls.append(edit,del);wrap.append(left,controls);$('list').append(wrap)})}
+$('add').onclick=()=>{let v={side:$('side').value,branch:$('branch').value,relation:$('relation').value,person:$('person').value.trim(),spouse:$('spouse').value.trim(),place:$('place').value.trim()};if(!v.person){alert('முதல் நபரின் பெயரை உள்ளிடுங்கள்');$('person').focus();return}data.push(v);persist();['person','spouse','place'].forEach(id=>$(id).value='');preview();$('person').focus()};
+$('clear').onclick=()=>{['person','spouse','place'].forEach(id=>$(id).value='');preview();$('person').focus()};
+$('clearAll').onclick=()=>{if(confirm('முழுப் பட்டியலையும் நீக்கவா?')){data=[];persist()}};
+function output(){return data.map((v,i)=>`${i+1}. ${line(v)} (${v.side} · ${v.branch})`).join('\n')}
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(output());alert('பட்டியல் நகலெடுக்கப்பட்டது')}catch(e){alert(output())}};
+$('txt').onclick=()=>{let b=new Blob([output()],{type:'text/plain;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='Wedding_Relatives_Tamil.txt';a.click();URL.revokeObjectURL(a.href)};
+$('pdf').onclick=()=>window.print();preview();render();
+</script></body></html>
